@@ -1,0 +1,19 @@
+import java.util.Scanner;
+
+public class largestdigit {
+    public static void main(String [] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int large=0;
+        while(n>0) {
+            int k = n % 10;
+            if (large < k) {
+                large = k;
+            }
+                n = n / 10;
+
+            }
+            System.out.println(large);
+
+    }
+}
