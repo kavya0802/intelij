@@ -1,0 +1,37 @@
+import java.util.Scanner;
+///*Print Yes If:
+//   eg:33322-yes
+//      22233-no
+//   If number contains even digits even number of time
+//   Odd digits odd number of times
+//Else
+//   Print No
+//   */
+public class counting {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int ec=0;
+        int oc=0;
+        while(n>0){
+           int k=n%10;
+           if(k%2==0){
+               ec++;
+           }
+           else{
+               oc++;
+           }
+           n=n/10;
+        }
+        if(ec%2==0){
+            System.out.println("yes");
+            System.out.println(ec);
+            System.out.println(oc);
+        }
+        else{
+            System.out.println("no");
+            System.out.println(oc);
+            System.out.println(ec);
+        }
+    }
+}
